@@ -1,0 +1,28 @@
+# Ismail Data Recovery (Ismail Nafiu)
+
+> Dedicated Data Recovery Specialist, Certified Starlink Satellite Installer, AI Integration Engineer, Full-Stack Software Developer, and CCNA/CCNP Network Consultant based in Ho, Volta Region, Ghana.
+
+## Business Summary
+- **Business Name:** Ismail Data Recovery (also known as Ismail Data Recovery & IT Solutions)
+- **Founder / Lead Engineer:** Ismail Nafiu
+- **Primary Category:** Data Recovery Service
+- **Location:** Ho, Volta Region, Ghana
+- **Areas Served:** Ho, Hohoe, Keta, Kpando, Aflao, Sogakope, Akatsi, Anloga, all of Volta Region, and nationwide across Ghana (plus remote software & AI consulting worldwide)
+- **Phone / WhatsApp:** +233 548 630 921 (https://wa.me/233548630921)
+- **Email:** ismailnafiu21@gmail.com
+- **Website:** https://aspinrin.github.io/
+
+## Core Services
+1. **Professional Data Recovery Service (Ho & Volta Region):**
+   - Recovery of lost, deleted, formatted, corrupted, or inaccessible data from Hard Disk Drives (HDD), Solid State Drives (SSD), NVMe drives, USB flash drives, SD/microSD memory cards, and unbootable Windows/Linux/Mac laptops.
+   - Partition recovery, file system repair, accidental format recovery, and hardware/firmware diagnostics.
+   - Strict client data confidentiality and a "No Data, No Fee" policy.
+2. **Starlink Satellite Installation & Enterprise Mesh WiFi:**
+   - Roof, wall, and pole Starlink dish mounting, obstruction-free alignment, weatherproof cabling, bypass mode setup, and Ubiquiti UniFi / TP-Link Deco mesh WiFi integration for homes, hotels, clinics, schools, and offices across Volta Region.
+3. **AI Business Implementation & Automation:**
+   - Custom AI integration into websites, apps, and business workflows (OpenAI GPT, Anthropic Claude APIs, custom chatbots, OCR document digitization, automated billing/record pipelines).
+4. **Full-Stack Software & Web3 Development:**
+   - Web and mobile applications built with Flutter, Node.js, Python, Firebase, AWS, Cloudflare, and Solana smart contracts.
+   - Founded platforms: Delili (https://delili.app), Yusrai (https://yusrai.app), RugVault (https://rugvault.xyz).
+5. **Network Engineering, Cybersecurity & Computer Repair:**
+   - CCNA/CCNP-trained network architecture, Kali Linux penetration testing, firewall security, SSD upgrades, OS installation, and computer diagnostics in Ho.

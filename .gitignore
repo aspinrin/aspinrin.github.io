@@ -1,0 +1,6 @@
+# Keep private CV documents out of public GitHub repository
+*.pdf
+Ismail_Nafiu_CV.html
+*CV*.html
+.DS_Store
+Thumbs.db
